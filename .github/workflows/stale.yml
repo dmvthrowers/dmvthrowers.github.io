@@ -28,3 +28,5 @@ jobs:
         stale-pr-message: 'Stale pull request message'
         stale-issue-label: 'no-issue-activity'
         stale-pr-label: 'no-pr-activity'
+        # Issues hold long-running planning (VSYC-27 and the like): mark, never auto-close.
+        days-before-issue-close: -1
