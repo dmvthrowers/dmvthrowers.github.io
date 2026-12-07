@@ -50,7 +50,6 @@
   width: auto;
   height: auto;
   outline: 3px solid #fff;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
 }
 /* Payment note style moved from inline */
 .payment-note {
